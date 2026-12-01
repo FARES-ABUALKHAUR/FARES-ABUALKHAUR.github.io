@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/FARES-ABUALKHAIR) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · faresmi.abualkhair@bahcesehir.edu.tr
+📫 [GitHub](https://github.com/FARES-ABUALKHAIR) · faresmi.abualkhair@bahcesehir.edu.tr
 
 ---
 
@@ -17,15 +17,15 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 1 | Git Introduction | My first repository, with commits and pushes to GitHub | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab01-git-introduction) |
-| 2 | Functions & Arrays | C++ functions that read, search and transform arrays | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab02-functions-arrays) |
-| 3 | Complexity Analysis | O(n), O(n²) and O(log n) algorithms, analyzed and compared | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 4 | Array List | A dynamic array list with insert, remove and search | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab04-array-list) |
-| 5 | Linked List | A singly linked list with inserts, delete and deep copy | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | A linked list stored inside an array, plus recursive functions | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, a bracket checker | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary and interpolation search; hash tables | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab09-sorting) |
+| 1 | Git Introduction | Made my first repo on GitHub and practiced committing and pushing | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab01-git-introduction) |
+| 2 | Functions & Arrays | Wrote C++ functions that work on arrays, like searching and printing | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab02-functions-arrays) |
+| 3 | Complexity Analysis | Compared how fast O(n), O(n²) and O(log n) algorithms grow | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab03-complexity-analysis) |
+| 4 | Array List | Built my own dynamic array list with insert, remove and search | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab04-array-list) |
+| 5 | Linked List | Made a singly linked list with insert, delete and a deep copy | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab05-linked-list) |
+| 6 | Array-Based Linked List & Recursion | Put a linked list inside an array and wrote some recursive functions | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
+| 7 | Stacks & Queues | Coded stacks and queues (array and linked versions) and a bracket checker | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab07-stacks-queues) |
+| 8 | Searching & Hashing | Tried sequential, binary and interpolation search and made hash tables | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab08-searching-hashing) |
+| 9 | Sorting | Implemented selection, insertion, merge and quick sort | [view](https://github.com/FARES-ABUALKHAIR/FARES-ABUALKHAIR.github.io/tree/main/labs/lab09-sorting) |
 
 ---
 
@@ -50,4 +50,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences here: which lab did you like most, what was hard, and what did you learn?*
+My favorite lab was **Lab 5 (Linked List)**. Working with pointers was hard at first, especially keeping track of which node points to which when inserting and deleting, and it took me a few tries to avoid losing the rest of the list. In the end I learned how a linked list differs from an array list, and why inserting at the front is O(1) while searching is still O(n).
